@@ -1,0 +1,25 @@
+{
+  "ntcrbs": "SPO",
+  "adhrVFlag": "Yes",
+  "lgnm": "ACME SYNTHETIC LABS PRIVATE LIMITED",
+  "stj": "State - Maharashtra,Division - Mumbai,Ward - Ward No.1",
+  "dty": "Regular",
+  "cxdt": "",
+  "gstin": "27AAAAA0000A1Z2",
+  "nba": [
+    "Office / Sale Office",
+    "Supplier of Services"
+  ],
+  "ekycVFlag": "No",
+  "cmpRt": "NA",
+  "rgdt": "01/07/2017",
+  "ctb": "Private Limited Company",
+  "pradr": {
+    "adr": "PLOT 42, EXAMPLE TECH PARK, MUMBAI, Maharashtra, 400001"
+  },
+  "sts": "Active",
+  "tradeNam": "ACME SYNTHETIC LABS",
+  "isFieldVisitConducted": "No",
+  "ctj": "State - CBIC,Zone - MUMBAI,Commissionerate - MUMBAI CENTRAL,Range - RANGE-I",
+  "einvoiceStatus": "Yes"
+}
